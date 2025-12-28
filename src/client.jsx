@@ -1,7 +1,10 @@
 import { hydrateRoot } from "react-dom/client";
-import App from "./App.js";
+import AppShell from "./AppShell.js";
+import { routes } from "./pageMap.js";
+
+const Page = routes[window.__PAGE__];
 
 hydrateRoot(
   document.getElementById("root"),
-  <App />
+  <AppShell Page={Page} />
 );
