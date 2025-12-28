@@ -3,7 +3,7 @@ export default function App() {
     return (
         <div>
             <h1>Hello from SSR</h1>
-            <button onClick={() => alert("Clicked!")}>
+            <button onClick={() => alert("Hydrated!")}>
                 Click me
             </button>
         </div>
